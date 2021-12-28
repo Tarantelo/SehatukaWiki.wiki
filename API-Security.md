@@ -9,4 +9,6 @@ The authorization logic is implemented on the API Gateway layer, basically it ch
 ```
 https://iid.googleapis.com/iid/info/{token}
 ```
-If this check passed, the api gateway will proxy the request to the correct api server (based on the version) and then will get the response and return it to the client
+If this check passed, the api gateway will proxy the request to the correct api server (based on the version) and then will get the response and return it to the client.
+
+The logic is implemented as a lambda function and is is being called from an "authorizer" added to the API gateway configuration, the whole source code of the lambda function can be reviewed in AWS lambda service.
