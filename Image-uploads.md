@@ -16,5 +16,9 @@ render json: { url: url, key: file_name }
 ```
 
 ## Reading/downloading
-When the file is requested from the back-end server, it generates a signed URL to read the requested file, this URL will expire after some time, so it is not possible to have a direct access link to any image or file.
+When the file is requested from the back-end server, it generates a signed URL to read the requested file, this URL will expire after some time, so it is not possible to have a direct access link to any image or file. This code here shows how the URL is being generated
+```
+file_key = "uploads/#{key}"
+Aws::S3::Object.new(bucket_name: ENV['S3_BUCKET_NAME'], key: file_key).presigned_url(:get)
+```
 
