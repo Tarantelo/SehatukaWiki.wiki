@@ -1,0 +1,1 @@
+All SVG icons used throughout the application are found in `components/svg`. The icons are included in the application in the form of react elements, and a few of them have attributes that help style them in different looks based on where they are used.
