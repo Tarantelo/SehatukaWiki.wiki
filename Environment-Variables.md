@@ -1,0 +1,4 @@
+At the time of writing this article, the only environment variable required by the application is `REACT_APP_BACKEND_URL`, which is `https://mekxpe38x8.execute-api.eu-west-1.amazonaws.com/staging` for testing, and `https://mekxpe38x8.execute-api.eu-west-1.amazonaws.com/prod` for production.
+
+The `.env` file bundled with the application is not set up. When testing locally, you should manually add `REACT_APP_BACKEND_URL` to the environment variables before running the application. For example, the following is how you would run the application on windows:
+`REACT_APP_BACKEND_URL=https://mekxpe38x8.execute-api.eu-west-1.amazonaws.com/staging npm start`
