@@ -1,0 +1,2 @@
+Patient appointments are viewed on the appointments page and are retrieved through `v2/doctor/appointments`.
+Unfortunately, the old API had the appointments only reference the patients that made them but not the doctors the appointments were made for. Therefore, the new API returns EVERY appointment for EVERY patient the doctor has, including appointments made with other doctors.
